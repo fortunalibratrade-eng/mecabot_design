@@ -1,0 +1,28 @@
+/* =====================================================================
+   MECABOT · performa/medium.css  —  SEIMBANG
+   Tanpa blur kaca sama sekali, tanpa animasi yang berulang, latar statis.
+   Transisi singkat (hover/warna) tetap ada. Bayangan dibuat ringan.
+   ===================================================================== */
+html:not(#_)[data-q="medium"] *,
+html:not(#_)[data-q="medium"] *::before,
+html:not(#_)[data-q="medium"] *::after {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  animation-iteration-count: 1 !important;
+  mix-blend-mode: normal !important;
+}
+html:not(#_)[data-q="medium"] .flow, html:not(#_)[data-q="medium"] .node-inner, html:not(#_)[data-q="medium"] .pill .d, html:not(#_)[data-q="medium"] .live-dot { animation: none !important; }
+html:not(#_)[data-q="medium"] #bg .aur i { animation: none !important; display: none; }
+html:not(#_)[data-q="medium"] #bg .aur i:nth-child(1), html:not(#_)[data-q="medium"] #bg .aur i:nth-child(2) { display: block; }
+html:not(#_)[data-q="medium"] #bg .grain, html:not(#_)[data-q="medium"] #bg .spot { display: none !important; }
+html:not(#_)[data-q="medium"] body { --surf: var(--surf-solid-a); }
+html:not(#_)[data-q="medium"] body:not(.theme-neu) :is(.form-card, .summary-card, .canvas-wrap, .sidebar, .stat-card, .month-card, .detail-card, .send-box, .banner, .node-inner, .pill, .subtabs, .link-row, .cal-grid) {
+  background: rgba(var(--glass-rgb), .88) !important;
+  box-shadow: 0 4px 14px rgba(var(--sh), .26) !important;
+}
+html:not(#_)[data-q="medium"] body:not(.theme-neu) :is(.pill, .link-row, .node-inner, .stat-card, .month-card) { box-shadow: none !important; }
+html:not(#_)[data-q="medium"] body :is(.form-card, .summary-card, .stat-card, .month-card, .detail-card)::after { display: none !important; }
+html:not(#_)[data-q="medium"] body :is(.form-card, .summary-card, .stat-card, .month-card, .detail-card, .canvas-wrap) { contain: layout style; }
+html:not(#_)[data-q="medium"] .page.active { animation: none !important; }
+html:not(#_)[data-q="medium"] .page-title { background: none !important; -webkit-text-fill-color: var(--text) !important; }
+html:not(#_)[data-q="medium"] .page-title .tag { -webkit-text-fill-color: var(--green) !important; }

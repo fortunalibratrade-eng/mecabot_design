@@ -1,0 +1,7 @@
+/* =====================================================================
+   MECABOT · performa/ultra.css  —  SUPER HIGH
+   Semua efek penuh dari mecabot.html dipakai apa adanya (blur di semua panel,
+   grain film, sorot kursor, partikel 60 fps). Tambahan khusus tier ini:
+   ===================================================================== */
+html:not(#_)[data-q="ultra"] #bg .grain, html:not(#_)[data-q="ultra"] #bg .spot { display: block; }
+html:not(#_)[data-q="ultra"] body :is(.form-card, .summary-card):hover { transition: transform .35s cubic-bezier(.2,.8,.2,1), box-shadow .35s; }
