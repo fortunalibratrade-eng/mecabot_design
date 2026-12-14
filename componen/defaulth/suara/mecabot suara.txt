@@ -1,0 +1,50 @@
+mecabot suara 
+
+
+khusus pembukaan market di dalanm voice ada hitung mundur di 5,4,3,2,1 itu di detik ke 8-9 gitu nah untuk membuat nya pas kita lihat jam market kamu pikir sendiri gmn agar pasnya ini copntoh teksuntuk file voice 
+- senin_buka_xau_Pembukaan_Emas_XAUUSD_Mingguan.mp3
+[keyboard typing] Perhatian Sir... hari ini hari Senin. [heartbeat] Pasar emas XAUUSD resmi buka dalam... [slowly] lima... empat... tiga... dua... satu! [bell ringing] [excited] Oke Sir! Candle pertama mulai bergerak, Mecabot siap memindai momentum! Harap perhatikan strategi dan manajemen risiko, [softly] pastikan batas risiko satu persen sudah sesuai ya, [whispering] Sir.
+
+-selasa_buka_xau_Pembukaan XAUUSD Setelah Rollover.mp3
+[engine starting] Selamat pagi [playful] Sir! Hari ini hari Selasa. [drum roll] Jeda harian selesai dalam... [slowly] lima... empat... tiga... dua... satu! [bell ringing] [excited] Oke Sir, pasar XAUUSD kembali aktif dan Mecabot siap beroperasi penuh! [keyboard typing] Harap perhatikan strategi dan manajemen risiko, [softly] pastikan semuanya sudah sesuai ya, Sir.
+
+kemudian di dalam file voice penutupan itu di putar 5 menit sebelum jam tutup nya gitu kerana isi voicec nya gini :
+-selasa_tutup_rollover.mp3
+[bell ringing] Informasi pasar [softly] Sir... hari ini hari Selasa. Lima menit lagi menuju jeda harian pukul empat lewat lima puluh sembilan menit pagi. Pasar XAUUSD akan tutup sementara untuk pergantian hari server, dan akan kembali buka hari Selasa ini pukul enam pagi nanti. Waspadai pelebaran spread. [rain falling] [softly] Silakan beristirahat sejenak, [whispering] Sir.
+
+buat pengaturan voice di pengaturan bener benr bagus dan seperti layak nya profesional ggitu lahhh yang simple dan gak keliataan bangat ai slop gitu dehhh singkron kan semuanya 
+dan pikiran gmn cara nya
+
+frontend/componen$ tree .
+.
+├── defaulth
+│   └── suara
+│       ├── informasi_mecabot_melakukan_apa
+│       │   ├── Boom!_Target_smashed!.mp3
+│       │   ├── Cut_loss_hit_Stay_disciplined_sirr.mp3
+│       │   ├── momentum_candle_comming_right_up_sirr.mp3
+│       │   ├── Momentum_candle_confirmed,_Sir._Time_to_execute_.mp3
+│       │   ├── Momentum_candle_invalid,_Sir._The_conditions_were_not_met.mp3
+│       │   ├── Order_cancelled,_Sir._Standing_by.mp3
+│       │   ├── order_filled.mp3
+│       │   └── Sir,_where are you?_Five_seconds_until_the_momentum_candle..mp3
+│       ├── mecabot suara.txt
+│       ├── Pembukaan_Emas_ XAUUSD_Mingguan
+│       │   └── senin_buka_xau_Pembukaan_Emas_XAUUSD_Mingguan.mp3
+│       ├── Pembukaan_XAUUSD_Setelah_Rollover
+│       │   ├── jumat_buka_xau_Pembukaan XAUUSD Setelah Rollover.mp3
+│       │   ├── kamis_buka_xau_Pembukaan XAUUSD Setelah Rollover.mp3
+│       │   ├── rabu_buka_xau_Pembukaan XAUUSD Setelah Rollover.mp3
+│       │   └── selasa_buka_xau_Pembukaan XAUUSD Setelah Rollover.mp3
+│       ├── Penutupan_Emas_ XAUUSD_Mingguan
+│       │   └── sabtu_tutup_akhir_pekan.mp3
+│       └── Penutupan_XAUUSD_Setelah_Rollover
+│           ├── jumat_tutup_rollover.mp3.mp3
+│           ├── kamis_tutup_rollover.mp3
+│           ├── rabu_tutup_rollover.mp3
+│           └── selasa_tutup_rollover.mp3
+├── user
+│   └── informasi_mecabot_melakukan_apa    --------> user hanya bisa ubah suara mecabot sesuai keinginannya
+└── video_intro
+    └── video_intro.mp4
+
