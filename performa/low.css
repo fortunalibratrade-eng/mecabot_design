@@ -1,0 +1,48 @@
+/* =====================================================================
+   MECABOT · performa/low.css  —  "ULTRA LITE"
+   Tujuan tunggal: lancar di laptop paling tua. Tidak ada efek visual:
+   tanpa blur kaca, bayangan, filter, animasi, transisi, atau latar bergerak.
+   Hanya dimuat saat kualitas = Low (file tier lain tidak diunduh).
+   ===================================================================== */
+html:not(#_)[data-q="low"] *:not(#intro-overlay):not(#intro-overlay *),
+html:not(#_)[data-q="low"] *::before,
+html:not(#_)[data-q="low"] *::after {
+  animation: none !important;
+  transition: none !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+  filter: none !important;
+  mix-blend-mode: normal !important;
+  will-change: auto !important;
+  scroll-behavior: auto !important;
+}
+
+/* latar: warna polos, tanpa lapisan/kanvas */
+html:not(#_)[data-q="low"] #bg, html:not(#_)[data-q="low"] #tv-fx { display: none !important; }
+html:not(#_)[data-q="low"] body { background: var(--bg-base) !important; background-image: none !important; --surf: var(--surf-solid); --surf-deep: var(--surf-solid); }
+
+/* permukaan: solid + garis tipis (pengganti bayangan/kaca), dan dibatasi area repaint-nya */
+html:not(#_)[data-q="low"] body :is(.sidebar, .form-card, .summary-card, .stat-card, .month-card, .detail-card, .canvas-wrap, .pill, .banner, .send-box,
+  .node-inner, .subtabs, .link-row, .cal-grid, .legend, .compass, .toast, .prob-card, .an-card, .an-hours, .an-hr, .jr-tzbar select) {
+  background: var(--surf-solid) !important;
+  border: 1px solid var(--border) !important;
+}
+html:not(#_)[data-q="low"] body :is(.form-card, .summary-card, .stat-card, .month-card, .detail-card, .canvas-wrap, .send-box, .banner, .link-row) { contain: layout paint style; }
+html:not(#_)[data-q="low"] body .canvas { background: var(--surf-solid) !important; }
+html:not(#_)[data-q="low"] body .form-input, html:not(#_)[data-q="low"] body select.form-input, html:not(#_)[data-q="low"] body .static-val, html:not(#_)[data-q="low"] body .check-row, html:not(#_)[data-q="low"] body .sound-row {
+  background-color: var(--field, var(--surf-solid)) !important; border: 1px solid var(--border) !important;
+}
+html:not(#_)[data-q="low"] body.theme-neu .nav-item.active, html:not(#_)[data-q="low"] body.theme-neu .subtabs button.on { border: 1px solid var(--green) !important; }
+html:not(#_)[data-q="low"] body .nav-item.active, html:not(#_)[data-q="low"] body .subtabs button.on { background: rgba(var(--g-rgb), .16) !important; }
+html:not(#_)[data-q="low"] body .btn-primary { background: var(--green) !important; color: #08110a !important; border: 0 !important; }
+
+/* hiasan murni dibuang */
+html:not(#_)[data-q="low"] :is(.form-card, .summary-card, .stat-card, .month-card, .detail-card)::after { display: none !important; }
+html:not(#_)[data-q="low"] .page-title { background: none !important; -webkit-text-fill-color: var(--text) !important; }
+html:not(#_)[data-q="low"] .page-title .tag { -webkit-text-fill-color: var(--green) !important; }
+html:not(#_)[data-q="low"] .brand-mark { background: var(--green) !important; }
+html:not(#_)[data-q="low"] .flow { stroke-dasharray: 6 6 !important; }
+html:not(#_)[data-q="low"] .mode-btn svg { transform: none !important; }
+html:not(#_)[data-q="low"] .page.active { opacity: 1 !important; transform: none !important; }

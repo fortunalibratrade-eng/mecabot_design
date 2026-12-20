@@ -1,0 +1,18 @@
+/* =====================================================================
+   MECABOT · performa/high.css  —  TINGGI
+   Blur kaca HANYA pada panel besar (sidebar, kartu form/ringkasan, kanvas).
+   Elemen kecil & banyak (pil, node, kartu statistik, baris) tanpa blur,
+   karena tiap blur = 1 lapisan GPU. Animasi hanya yang murah.
+   ===================================================================== */
+html:not(#_)[data-q="high"] body :is(.pill, .node-inner, .link-row, .detail-card, .cal-grid, .month-card, .stat-card, .banner, .subtabs, .legend, .toast, .an-card, .prob-card) {
+  backdrop-filter: none !important; -webkit-backdrop-filter: none !important;
+  background: rgba(var(--glass-rgb), .84) !important;
+}
+html:not(#_)[data-q="high"] body:not(.theme-neu) :is(.pill, .node-inner, .link-row, .stat-card, .month-card, .an-card) { box-shadow: none !important; }
+html:not(#_)[data-q="high"] body :is(.sidebar, .form-card, .summary-card, .canvas-wrap, .send-box) {
+  backdrop-filter: blur(min(var(--glass-blur, 16px), 18px)) saturate(160%) !important;
+  -webkit-backdrop-filter: blur(min(var(--glass-blur, 16px), 18px)) saturate(160%) !important;
+}
+html:not(#_)[data-q="high"] :is(.tag, .mode-btn, .nav-badge) { backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
+html:not(#_)[data-q="high"] #bg .grain, html:not(#_)[data-q="high"] #bg .spot { display: none !important; }
+html:not(#_)[data-q="high"] .flow { animation-duration: 2.4s; }
